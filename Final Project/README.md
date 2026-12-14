@@ -8,13 +8,13 @@
 
 Recipe in Motion combines wearable motion sensing, an instrumented utensil station, and an interactive recipe. A novice cook can keep their hands on the task, confirm progress with head gestures, receive feedback about cooking movements, and see which utensil to pick up or return. We narrowed a broad exploration of movement-based interaction to one complete recipe so that the physical actions, interface, and feedback could be developed together.
 
-> **Documentation status:** The implementation and technical-development record are archived below. Original student sketches, final product photographs, human-participant test evidence, and the demonstration video are still to be inserted. **ADD MEDIA / ADD RESULTS** blocks identify missing material; they are not evidence that a test has been completed.
+> **Documentation status:** The implementation and technical-development record are archived below. Final product, process, and showcase photographs and the demonstration video are now included. Original student sketches and the written human-participant test results are still to be inserted. **ADD MEDIA / ADD RESULTS** blocks identify missing material; they are not evidence that a test has been completed.
 
 **Quick links:** [Start the complete system](docs/RUNNING.md) · [Wiring and assembly](docs/HARDWARE.md) · [Recognition implementation](docs/RECOGNITION.md) · [User-test worksheet](docs/USER_TESTS.md) · [Media checklist](assets/README.md) · **[▶ Demo video](https://drive.google.com/file/d/1g60sNzt-y7SpzYdWzCEP49GR8kQY58Lc/view?usp=sharing)** · [Final showcase photos & videos (Drive)](https://drive.google.com/drive/folders/110BAjvY2zxIKSemKljA0ATdehYTL2eOX?usp=sharing)
 
-> **ADD MEDIA — Final product photograph**
-> Place a real photograph in `assets/product/`: show the wearable sensors, five utensil stations, two Pis, and recipe screen in the same setup. Add a caption identifying the photographed version and whether the pan was heated.
-> <!-- After adding the photo: ![Complete Recipe in Motion prototype](assets/product/final-setup.jpg) -->
+![The complete Recipe in Motion setup at the final showcase: wearable gown with head and hand sensors, chef's hat, Raspberry Pi, utensil station, and the recipe interface on the laptop](assets/product/produtc1.jpg)
+
+<sub>The final showcase setup: the sensor-instrumented gown and gloves, chef's hat, Raspberry Pi, utensil station (right), and the recipe interface on the laptop.</sub>
 
 ## 1. Project selection: problem, motivation, and experience
 
@@ -101,8 +101,10 @@ Our early discussions considered head, hand, and wrist inputs in cooking, exerci
 
 The recipe contains contrasting movements: repeated cutting, periodic stirring, discrete grinder twists, and a potentially slow spatula flip. Preparing ingredients and putting tools back are embedded in those actions rather than treated as separate headline tasks. All stirring uses chopsticks in the final recipe.
 
-> **ADD MEDIA — Scenario and physical development**
-> Insert real photographs of the early mounting experiments, the utensil-station layout, and the complete recipe rehearsal in `assets/process/`. Caption the design question and change shown by each image.
+**Development photos**
+
+<table><tr><td width="50%" valign="top"><img src="assets/process/IMG_6034.jpg" alt="Wiring the wearable IMU chain to the Pi and checking the raw sensor stream on the laptop." width="100%"><br><sub>Wiring the wearable IMU chain to the Pi and checking the raw sensor stream on the laptop.</sub></td><td width="50%" valign="top"><img src="assets/process/IMG_6240.jpg" alt="Assembling the hand sensors onto disposable gloves." width="100%"><br><sub>Assembling the hand sensors onto disposable gloves.</sub></td></tr></table>
+<table><tr><td width="50%" valign="top"><img src="assets/process/IMG_6241.jpg" alt="First full wearable test: head and hand sensors worn while the interface runs." width="100%"><br><sub>First full wearable test: head and hand sensors worn while the interface runs.</sub></td><td width="50%" valign="top"><img src="assets/process/IMG_6478.jpg" alt="Testing hand-motion recognition against the “Stir until smooth” step." width="100%"><br><sub>Testing hand-motion recognition against the “Stir until smooth” step.</sub></td></tr></table>
 
 ### Decisions driven by implementation and feedback
 
@@ -144,8 +146,11 @@ The screen uses movement feedback for chopping, stirring, twisting, and flipping
 
 The final memory view derives a recipe timeline, active-feedback durations, pauses, and interaction history from the session. It stores records in browser `localStorage`. These are interface records, not independently measured food quality, hand accuracy, or tool safety. Clearing browser storage or changing origin/device can remove or separate the record.
 
-> **ADD MEDIA — Final interface and product**
-> Add screenshots of pickup feedback, a recognized movement, completion, and session memory in `assets/product/`. Add real wearable and station photographs with mounting orientation visible. Do not use generated product images as evidence of the built device.
+![Cooking the scallion egg pancake while wearing the hand sensors](assets/product/product2.jpg)
+
+<sub>The finished system in use: flipping the pancake with the spatula while wearing the hand sensors.</sub>
+
+> **ADD MEDIA — Interface screenshots:** pickup feedback, a recognized movement, completion, and session memory can still be added in `assets/product/`.
 
 ## 6. Technical architecture and reproducibility
 
@@ -220,8 +225,11 @@ The [user-test worksheet](docs/USER_TESTS.md) provides a proposed protocol and a
 
 Useful measurements include unintended head commands per minute, missed commands, classifier confusion against video labels, false utensil transitions, manual intervention counts, and completion time. Report denominators and invalid-data intervals. Do not interpret the recipe's stored animation time as independently verified stirring duration.
 
-> **ADD MEDIA — Users interacting with the device**
-> Place permission-cleared test photographs in `assets/user-tests/` and add a video link. Identify which interaction is autonomous, sensor-driven, manual, or facilitator-assisted. Keep participant identities anonymous unless permission explicitly allows attribution.
+**Final showcase**
+
+<table><tr><td width="50%" valign="top"><img src="assets/user-tests/team1.jpg" alt="The team with the cooking station at the final showcase." width="100%"><br><sub>The team with the cooking station at the final showcase.</sub></td><td width="50%" valign="top"><img src="assets/user-tests/IMG_8935.jpg" alt="Showcase visitors with the pancakes they made using Recipe in Motion." width="100%"><br><sub>Showcase visitors with the pancakes they made using Recipe in Motion.</sub></td></tr></table>
+
+The [demonstration video](#8-demonstration-and-testing-video) shows the system being used end to end.
 
 ## 8. Demonstration and testing video
 
@@ -256,6 +264,10 @@ The project draws on the course's Raspberry Pi, sensing, and distributed-interac
 
 ChatGPT/Codex assisted with software implementation/debugging, integration, report editing, and the code-derived technical diagrams. This assistance does not supply the student-only initial exploration material or replace actual user testing. Each member must retain the final deliverables in their own lab repository; this copy is Aurora's individual-repository submission.
 
+![The Recipe in Motion team at the final showcase](assets/user-tests/team2.jpg)
+
+<sub>The team at the final showcase.</sub>
+
 ## Submission checklist
 
 - [x] Updated plan, motivation, scope, materials, and fall-back plan.
@@ -263,7 +275,7 @@ ChatGPT/Codex assisted with software implementation/debugging, integration, repo
 - [x] Reproduction/startup guide and generated technical diagrams.
 - [x] Documented development iterations and available historical test evidence.
 - [ ] Original student sketches and notes (no AI assistance).
-- [ ] Final physical build and interface photographs.
+- [x] Final physical build and interface photographs.
 - [ ] Actual human-participant test execution, feedback, and resulting iteration.
 - [x] Working demonstration/testing video link with real participants.
 - [ ] Confirm final team contributions and exhibition date.
