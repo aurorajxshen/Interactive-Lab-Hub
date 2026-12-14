@@ -10,7 +10,7 @@ Recipe in Motion combines wearable motion sensing, an instrumented utensil stati
 
 > **Documentation status:** The implementation and technical-development record are archived below. Original student sketches, final product photographs, human-participant test evidence, and the demonstration video are still to be inserted. **ADD MEDIA / ADD RESULTS** blocks identify missing material; they are not evidence that a test has been completed.
 
-**Quick links:** [Start the complete system](docs/RUNNING.md) · [Wiring and assembly](docs/HARDWARE.md) · [Recognition implementation](docs/RECOGNITION.md) · [User-test worksheet](docs/USER_TESTS.md) · [Media checklist](assets/README.md)
+**Quick links:** [Start the complete system](docs/RUNNING.md) · [Wiring and assembly](docs/HARDWARE.md) · [Recognition implementation](docs/RECOGNITION.md) · [User-test worksheet](docs/USER_TESTS.md) · [Media checklist](assets/README.md) · **[▶ Demo video](https://drive.google.com/file/d/1g60sNzt-y7SpzYdWzCEP49GR8kQY58Lc/view?usp=sharing)** · [Final showcase photos & videos (Drive)](https://drive.google.com/drive/folders/110BAjvY2zxIKSemKljA0ATdehYTL2eOX?usp=sharing)
 
 > **ADD MEDIA — Final product photograph**
 > Place a real photograph in `assets/product/`: show the wearable sensors, five utensil stations, two Pis, and recipe screen in the same setup. Add a caption identifying the photographed version and whether the pan was heated.
@@ -225,7 +225,9 @@ Useful measurements include unintended head commands per minute, missed commands
 
 ## 8. Demonstration and testing video
 
-**ADD VIDEO LINK:** A real participant testing the assembled system is required. The link is intentionally not fabricated. Put the final link, thumbnail, date, and tested code commit in [assets/video/README.md](assets/video/README.md), then embed/link it here.
+**[▶ Watch the demonstration video (Google Drive)](https://drive.google.com/file/d/1g60sNzt-y7SpzYdWzCEP49GR8kQY58Lc/view?usp=sharing)**
+
+Additional raw clips and photos from the final showcase: [Final showcase folder](https://drive.google.com/drive/folders/110BAjvY2zxIKSemKljA0ATdehYTL2eOX?usp=sharing). Notes on the footage are in [assets/video/README.md](assets/video/README.md).
 
 The video should make the input/output connection visible: a participant picks up a tool, performs an action, sees feedback, confirms with a nod, returns the tool, advances, and recovers from an incorrect input. Include both the physical apparatus and the interface. Label any manual overrides and the recognition mode. A screen recording or animation alone does not document interaction with a human participant.
 
@@ -263,6 +265,6 @@ ChatGPT/Codex assisted with software implementation/debugging, integration, repo
 - [ ] Original student sketches and notes (no AI assistance).
 - [ ] Final physical build and interface photographs.
 - [ ] Actual human-participant test execution, feedback, and resulting iteration.
-- [ ] Working demonstration/testing video link with real participants.
+- [x] Working demonstration/testing video link with real participants.
 - [ ] Confirm final team contributions and exhibition date.
 - [ ] Copy the completed deliverables to every team member's individual lab repository.
